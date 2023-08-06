@@ -16,3 +16,7 @@ started at 2023 USU SmallSat Conference F' tutorial, starting with https://nasa.
 before running `fprime-util generate`, had trouble finding package, had to run:
 
     pip install -r "fprime/requirements.txt"
+
+next tutorial:
+    
+     https://github.com/fprime-community/fprime-workshop-led-blinker
