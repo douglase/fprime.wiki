@@ -13,6 +13,6 @@ started at 2023 USU SmallSat Conference F' tutorial, starting with https://nasa.
     https://nasa.github.io/fprime/INSTALL.html#requirements
 
 
-#had trouble finding package, had to run:
+before running `fprime-util generate`, had trouble finding package, had to run:
 
     pip install -r "fprime/requirements.txt"
