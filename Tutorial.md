@@ -20,3 +20,10 @@ before running `fprime-util generate`, had trouble finding package, had to run:
 next tutorial:
     
 https://github.com/fprime-community/fprime-workshop-led-blinker
+
+FAQ: 
+
+Q: does order matter in .fpp files?
+A: no
+
+
